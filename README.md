@@ -6,11 +6,11 @@
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
+
 ## 🌐 데모
 
-[여기를 클릭하여 웹사이트 방문](https://yourusername.github.io/lotto-analyzer/)
+[여기를 클릭하여 웹사이트 방문](https://winter-choi.github.io/lotto_analyzer/)
 
-> **참고**: 위 링크에서 `yourusername`을 본인의 GitHub 사용자명으로 변경하세요.
 
 ## ✨ 주요 기능
 
@@ -24,7 +24,7 @@
 
 ### 웹사이트에서 바로 사용
 
-1. [데모 사이트](https://yourusername.github.io/lotto-analyzer/) 방문
+1. [데모 사이트](https://winter-choi.github.io/lotto_analyzer/) 방문
 2. 분석할 회차 수 선택 (100 / 500 / 1000회차)
 3. 생성할 조합 수 입력 (1~10개)
 4. "분석 시작" 버튼 클릭
@@ -132,7 +132,7 @@ MIT License - 자유롭게 사용, 수정, 배포 가능합니다.
 
 ## 💬 문의 및 지원
 
-프로젝트 관련 문의사항이나 버그 제보는 [Issues](https://github.com/yourusername/lotto-analyzer/issues)에 남겨주세요.
+프로젝트 관련 문의사항이나 버그 제보는 [Issues](https://github.com/winter-choi/lotto_analyzer/issues)에 남겨주세요.
 
 ## ☕ 후원
 
@@ -142,6 +142,5 @@ MIT License - 자유롭게 사용, 수정, 배포 가능합니다.
 
 ---
 
-**도박 문제 상담**: 한국도박문제예방치유원 ☎ 1336
 
-Made with ❤️ by [Your Name]
+Made with ❤️ by [winter-choi]
